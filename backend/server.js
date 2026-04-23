@@ -19,10 +19,8 @@ app.use(express.json());
 app.use("/api/auth", authRoutes);
 app.use("/api/stores", storeRoutes);
 app.use("/api/reviews", reviewRoutes);
-app.use("/uploads",express.static("uploads"));
-const reviewRoutes = require("./routes/reviewRoutes");
 
-
+app.use("/uploads", express.static("uploads"));
 
 const PORT = process.env.PORT || 5000;
 
